@@ -5,9 +5,9 @@ import time
 
 app = FastAPI()
 
-EMAIL = "YOUR_EMAIL"
+EMAIL = "23f2004186@ds.study.iitm.ac.in"
 
-ALLOWED_ORIGIN = "YOUR_ALLOWED_ORIGIN"
+ALLOWED_ORIGIN = "https://dash-oali30.example.com/"
 
 app.add_middleware(
     CORSMiddleware,
